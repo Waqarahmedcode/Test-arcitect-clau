@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Venice",
+      "hasCanvas": false,
+      "bodyTextLen": 112,
+      "bodyTextHash": "a3034d8f1d6d3b2110326b392d49dee374843d9bdd5dae8aac4198c8dc71c7b3",
+      "bodyTextPrefix": "VENICE Timeless Beauty, Endless Romance Discover Venice Iconic c",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Venice",
+      "hasCanvas": false,
+      "bodyTextLen": 112,
+      "bodyTextHash": "a3034d8f1d6d3b2110326b392d49dee374843d9bdd5dae8aac4198c8dc71c7b3",
+      "bodyTextPrefix": "VENICE Timeless Beauty, Endless Romance Discover Venice Iconic c",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
